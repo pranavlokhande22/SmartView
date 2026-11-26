@@ -1,6 +1,6 @@
 # SmartReview
 
-SmartReview is an offline, end-to-end app reviews analytics tool. It ingests CSV/XLSX files of user reviews, cleans and normalizes text, predicts sentiment using a lightweight ML model, extracts high-impact themes, ranks issues by severity, and provides an interactive NiceGUI dashboard with export options.
+SmartView is an offline, end-to-end app reviews analytics tool. It ingests CSV/XLSX files of user reviews, cleans and normalizes text, predicts sentiment using a lightweight ML model, extracts high-impact themes, ranks issues by severity, and provides an interactive NiceGUI dashboard with export options.
 
 ## Key Features
 - **Ingestion**: Upload CSV/XLSX and auto-normalize common column names.
